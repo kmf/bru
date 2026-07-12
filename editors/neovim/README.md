@@ -30,6 +30,19 @@ use {
 }
 ```
 
+### LazyVim (install script)
+
+From a clone of this repo, run the installer. It symlinks the theme onto
+Neovim's runtimepath and writes the LazyVim activation spec — no plugin
+download needed (the plugin lives in a subdir, so `"kmf/bru"` won't fetch it):
+
+```bash
+editors/neovim/install.sh                 # symlink + activate bru-espresso
+editors/neovim/install.sh --variant latte # activate bru-latte instead
+editors/neovim/install.sh --copy          # copy files instead of symlinking
+editors/neovim/install.sh --no-activate   # install theme only, skip plugins/
+```
+
 ### Manual
 
 ```bash
