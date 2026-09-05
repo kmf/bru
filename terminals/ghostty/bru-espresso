@@ -9,18 +9,18 @@ selection-background = 322b23
 selection-foreground = fbf3db
 
 palette = 0=#1c1814
-palette = 1=#fa5750
-palette = 2=#75b938
+palette = 1=#fc8c87
+palette = 2=#78be39
 palette = 3=#dbb32d
-palette = 4=#4695f7
-palette = 5=#f275be
+palette = 4=#73aff9
+palette = 5=#f489c7
 palette = 6=#41c7b9
 palette = 7=#f5e8c7
 palette = 8=#3a332b
-palette = 9=#ff665c
+palette = 9=#ff8b83
 palette = 10=#84c747
 palette = 11=#ebc13d
-palette = 12=#58a3ff
+palette = 12=#6dafff
 palette = 13=#ff84cd
 palette = 14=#53d6c7
 palette = 15=#fbf3db

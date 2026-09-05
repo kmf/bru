@@ -16,9 +16,9 @@ k9s:
   prompt:
     fgColor: "#f5e8c7"
     bgColor: "#1c1814"
-    suggestColor: "#4695f7"
+    suggestColor: "#73aff9"
   info:
-    fgColor: "#8a7f6f"
+    fgColor: "#b2ab9f"
     sectionColor: "#dbb32d"
   dialog:
     fgColor: "#f5e8c7"
@@ -27,7 +27,7 @@ k9s:
     buttonBgColor: "#dbb32d"
     buttonFocusFgColor: "#1c1814"
     buttonFocusBgColor: "#ebc13d"
-    labelFgColor: "#ed8649"
+    labelFgColor: "#ef9762"
     fieldFgColor: "#f5e8c7"
   frame:
     border:
@@ -36,35 +36,35 @@ k9s:
     menu:
       fgColor: "#f5e8c7"
       keyColor: "#dbb32d"
-      numKeyColor: "#af88eb"
+      numKeyColor: "#bd9dee"
     crumbs:
       fgColor: "#1c1814"
       bgColor: "#dbb32d"
-      activeColor: "#ed8649"
+      activeColor: "#ef9762"
     status:
-      newColor: "#4695f7"
+      newColor: "#73aff9"
       modifyColor: "#dbb32d"
-      addColor: "#75b938"
-      pendingColor: "#ed8649"
-      errorColor: "#fa5750"
+      addColor: "#78be39"
+      pendingColor: "#ef9762"
+      errorColor: "#fc8c87"
       highlightColor: "#41c7b9"
-      killColor: "#f275be"
-      completedColor: "#8a7f6f"
+      killColor: "#f489c7"
+      completedColor: "#b2ab9f"
     title:
       fgColor: "#dbb32d"
       bgColor: "#1c1814"
-      highlightColor: "#4695f7"
-      counterColor: "#af88eb"
+      highlightColor: "#73aff9"
+      counterColor: "#bd9dee"
       filterColor: "#41c7b9"
   views:
     charts:
       bgColor: "#1c1814"
       defaultDialColors:
-        - "#4695f7"
-        - "#fa5750"
+        - "#73aff9"
+        - "#fc8c87"
       defaultChartColors:
-        - "#4695f7"
-        - "#fa5750"
+        - "#73aff9"
+        - "#fc8c87"
     table:
       fgColor: "#f5e8c7"
       bgColor: "#1c1814"
@@ -74,22 +74,22 @@ k9s:
       header:
         fgColor: "#dbb32d"
         bgColor: "#1c1814"
-        sorterColor: "#4695f7"
+        sorterColor: "#73aff9"
     xray:
       fgColor: "#f5e8c7"
       bgColor: "#1c1814"
       cursorColor: "#dbb32d"
-      graphicColor: "#af88eb"
-      showColor: "#75b938"
+      graphicColor: "#bd9dee"
+      showColor: "#78be39"
     yaml:
-      keyColor: "#4695f7"
-      colonColor: "#8a7f6f"
-      valueColor: "#75b938"
+      keyColor: "#73aff9"
+      colonColor: "#b2ab9f"
+      valueColor: "#78be39"
     logs:
       fgColor: "#f5e8c7"
       bgColor: "#1c1814"
       indicator:
         fgColor: "#dbb32d"
         bgColor: "#1c1814"
-        toggleOnColor: "#75b938"
-        toggleOffColor: "#8a7f6f"
+        toggleOnColor: "#78be39"
+        toggleOffColor: "#b2ab9f"

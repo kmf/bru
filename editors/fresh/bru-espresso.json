@@ -1,0 +1,483 @@
+{
+  "name": "bru-espresso",
+  "editor": {
+    "bg": [
+      28,
+      24,
+      20
+    ],
+    "fg": [
+      245,
+      232,
+      199
+    ],
+    "cursor": [
+      219,
+      179,
+      45
+    ],
+    "selection_bg": [
+      50,
+      43,
+      35
+    ],
+    "current_line_bg": [
+      38,
+      33,
+      28
+    ],
+    "line_number_fg": [
+      97,
+      87,
+      75
+    ],
+    "line_number_bg": [
+      28,
+      24,
+      20
+    ],
+    "diff_add_bg": [
+      44,
+      53,
+      26
+    ],
+    "diff_remove_bg": [
+      68,
+      35,
+      31
+    ],
+    "diff_add_highlight_bg": [
+      56,
+      76,
+      32
+    ],
+    "diff_remove_highlight_bg": [
+      99,
+      44,
+      39
+    ],
+    "whitespace_indicator_fg": [
+      58,
+      51,
+      43
+    ],
+    "bracket_match_fg": [
+      219,
+      179,
+      45
+    ],
+    "indent_rainbow_1": [
+      244,
+      137,
+      199
+    ],
+    "indent_rainbow_2": [
+      219,
+      179,
+      45
+    ],
+    "indent_rainbow_3": [
+      120,
+      190,
+      57
+    ],
+    "indent_rainbow_4": [
+      65,
+      199,
+      185
+    ],
+    "indent_rainbow_5": [
+      245,
+      232,
+      199
+    ],
+    "indent_rainbow_6": [
+      189,
+      157,
+      238
+    ],
+    "bracket_rainbow_1": [
+      244,
+      137,
+      199
+    ],
+    "bracket_rainbow_2": [
+      219,
+      179,
+      45
+    ],
+    "bracket_rainbow_3": [
+      120,
+      190,
+      57
+    ],
+    "bracket_rainbow_4": [
+      65,
+      199,
+      185
+    ],
+    "bracket_rainbow_5": [
+      245,
+      232,
+      199
+    ],
+    "bracket_rainbow_6": [
+      189,
+      157,
+      238
+    ]
+  },
+  "ui": {
+    "semantic_highlight_bg": [
+      50,
+      43,
+      35
+    ],
+    "tab_active_fg": [
+      28,
+      24,
+      20
+    ],
+    "tab_active_bg": [
+      219,
+      179,
+      45
+    ],
+    "tab_inactive_fg": [
+      178,
+      171,
+      159
+    ],
+    "tab_inactive_bg": [
+      38,
+      33,
+      28
+    ],
+    "tab_separator_bg": [
+      28,
+      24,
+      20
+    ],
+    "tab_hover_bg": [
+      50,
+      43,
+      35
+    ],
+    "status_bar_fg": [
+      28,
+      24,
+      20
+    ],
+    "status_bar_bg": [
+      219,
+      179,
+      45
+    ],
+    "status_palette_fg": [
+      28,
+      24,
+      20
+    ],
+    "status_palette_bg": [
+      65,
+      199,
+      185
+    ],
+    "prompt_fg": [
+      28,
+      24,
+      20
+    ],
+    "prompt_bg": [
+      120,
+      190,
+      57
+    ],
+    "prompt_selection_fg": [
+      251,
+      243,
+      219
+    ],
+    "prompt_selection_bg": [
+      28,
+      24,
+      20
+    ],
+    "popup_border_fg": [
+      219,
+      179,
+      45
+    ],
+    "popup_bg": [
+      28,
+      24,
+      20
+    ],
+    "popup_selection_bg": [
+      219,
+      179,
+      45
+    ],
+    "popup_text_fg": [
+      245,
+      232,
+      199
+    ],
+    "text_input_selection_bg": [
+      50,
+      43,
+      35
+    ],
+    "suggestion_bg": [
+      28,
+      24,
+      20
+    ],
+    "suggestion_selected_bg": [
+      50,
+      43,
+      35
+    ],
+    "menu_bg": [
+      28,
+      24,
+      20
+    ],
+    "menu_fg": [
+      245,
+      232,
+      199
+    ],
+    "menu_active_bg": [
+      50,
+      43,
+      35
+    ],
+    "menu_active_fg": [
+      65,
+      199,
+      185
+    ],
+    "menu_dropdown_bg": [
+      28,
+      24,
+      20
+    ],
+    "menu_dropdown_fg": [
+      245,
+      232,
+      199
+    ],
+    "menu_highlight_bg": [
+      219,
+      179,
+      45
+    ],
+    "menu_highlight_fg": [
+      28,
+      24,
+      20
+    ],
+    "menu_border_fg": [
+      97,
+      87,
+      75
+    ],
+    "menu_separator_fg": [
+      97,
+      87,
+      75
+    ],
+    "menu_hover_bg": [
+      50,
+      43,
+      35
+    ],
+    "menu_hover_fg": [
+      245,
+      232,
+      199
+    ],
+    "menu_disabled_fg": [
+      97,
+      87,
+      75
+    ],
+    "menu_disabled_bg": [
+      28,
+      24,
+      20
+    ],
+    "help_bg": [
+      28,
+      24,
+      20
+    ],
+    "help_fg": [
+      245,
+      232,
+      199
+    ],
+    "help_key_fg": [
+      65,
+      199,
+      185
+    ],
+    "help_separator_fg": [
+      97,
+      87,
+      75
+    ],
+    "help_indicator_fg": [
+      252,
+      140,
+      135
+    ],
+    "help_indicator_bg": [
+      28,
+      24,
+      20
+    ],
+    "split_separator_fg": [
+      97,
+      87,
+      75
+    ],
+    "scrollbar_track_fg": [
+      50,
+      43,
+      35
+    ],
+    "scrollbar_thumb_fg": [
+      97,
+      87,
+      75
+    ],
+    "scrollbar_track_hover_fg": [
+      58,
+      51,
+      43
+    ],
+    "scrollbar_thumb_hover_fg": [
+      65,
+      199,
+      185
+    ],
+    "settings_selected_bg": [
+      58,
+      51,
+      43
+    ],
+    "settings_selected_fg": [
+      245,
+      232,
+      199
+    ],
+    "popup_selection_fg": [
+      28,
+      24,
+      20
+    ]
+  },
+  "search": {
+    "match_bg": [
+      219,
+      179,
+      45
+    ],
+    "match_fg": [
+      28,
+      24,
+      20
+    ]
+  },
+  "diagnostic": {
+    "error_fg": [
+      252,
+      140,
+      135
+    ],
+    "error_bg": [
+      61,
+      33,
+      29
+    ],
+    "warning_fg": [
+      219,
+      179,
+      45
+    ],
+    "warning_bg": [
+      57,
+      47,
+      24
+    ],
+    "info_fg": [
+      115,
+      175,
+      249
+    ],
+    "info_bg": [
+      34,
+      43,
+      54
+    ],
+    "hint_fg": [
+      178,
+      171,
+      159
+    ],
+    "hint_bg": [
+      28,
+      24,
+      20
+    ]
+  },
+  "syntax": {
+    "keyword": [
+      252,
+      140,
+      135
+    ],
+    "string": [
+      120,
+      190,
+      57
+    ],
+    "comment": [
+      178,
+      171,
+      159
+    ],
+    "function": [
+      115,
+      175,
+      249
+    ],
+    "type": [
+      189,
+      157,
+      238
+    ],
+    "variable": [
+      245,
+      232,
+      199
+    ],
+    "variable_builtin": [
+      239,
+      151,
+      98
+    ],
+    "constant": [
+      239,
+      151,
+      98
+    ],
+    "operator": [
+      245,
+      232,
+      199
+    ]
+  }
+}

@@ -16,20 +16,20 @@ return {
 
   ansi = {
     "#1c1814", -- black
-    "#fa5750", -- red
-    "#75b938", -- green
+    "#fc8c87", -- red
+    "#78be39", -- green
     "#dbb32d", -- yellow
-    "#4695f7", -- blue
-    "#f275be", -- magenta
+    "#73aff9", -- blue
+    "#f489c7", -- magenta
     "#41c7b9", -- cyan
     "#f5e8c7", -- white
   },
   brights = {
     "#3a332b", -- bright black
-    "#ff665c", -- bright red
+    "#ff8b83", -- bright red
     "#84c747", -- bright green
     "#ebc13d", -- bright yellow
-    "#58a3ff", -- bright blue
+    "#6dafff", -- bright blue
     "#ff84cd", -- bright magenta
     "#53d6c7", -- bright cyan
     "#fbf3db", -- bright white
@@ -44,7 +44,7 @@ return {
     },
     inactive_tab = {
       bg_color = "#1c1814",
-      fg_color = "#8a7f6f",
+      fg_color = "#b2ab9f",
     },
     inactive_tab_hover = {
       bg_color = "#26211c",
@@ -52,7 +52,7 @@ return {
     },
     new_tab = {
       bg_color = "#1c1814",
-      fg_color = "#8a7f6f",
+      fg_color = "#b2ab9f",
     },
   },
 }

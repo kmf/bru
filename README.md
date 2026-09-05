@@ -21,26 +21,26 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | ![border](https://singlecolorimage.com/get/3a332b/16x16) | border | `#3a332b` |
 | ![fg](https://singlecolorimage.com/get/f5e8c7/16x16) | fg | `#f5e8c7` |
 | ![fg_alt](https://singlecolorimage.com/get/fbf3db/16x16) | fg_alt | `#fbf3db` |
-| ![fg_muted](https://singlecolorimage.com/get/8a7f6f/16x16) | fg_muted | `#8a7f6f` |
+| ![fg_muted](https://singlecolorimage.com/get/b2ab9f/16x16) | fg_muted | `#b2ab9f` |
 
 **Accents**
 
 | | Token | Hex |
 |---|---|---|
 | ![yellow](https://singlecolorimage.com/get/dbb32d/16x16) | yellow | `#dbb32d` |
-| ![orange](https://singlecolorimage.com/get/ed8649/16x16) | orange | `#ed8649` |
-| ![red](https://singlecolorimage.com/get/fa5750/16x16) | red | `#fa5750` |
-| ![magenta](https://singlecolorimage.com/get/f275be/16x16) | magenta | `#f275be` |
-| ![violet](https://singlecolorimage.com/get/af88eb/16x16) | violet | `#af88eb` |
-| ![blue](https://singlecolorimage.com/get/4695f7/16x16) | blue | `#4695f7` |
+| ![orange](https://singlecolorimage.com/get/ef9762/16x16) | orange | `#ef9762` |
+| ![red](https://singlecolorimage.com/get/fc8c87/16x16) | red | `#fc8c87` |
+| ![magenta](https://singlecolorimage.com/get/f489c7/16x16) | magenta | `#f489c7` |
+| ![violet](https://singlecolorimage.com/get/bd9dee/16x16) | violet | `#bd9dee` |
+| ![blue](https://singlecolorimage.com/get/73aff9/16x16) | blue | `#73aff9` |
 | ![teal](https://singlecolorimage.com/get/41c7b9/16x16) | teal | `#41c7b9` |
-| ![green](https://singlecolorimage.com/get/75b938/16x16) | green | `#75b938` |
+| ![green](https://singlecolorimage.com/get/78be39/16x16) | green | `#78be39` |
 | ![bright_yellow](https://singlecolorimage.com/get/ebc13d/16x16) | bright_yellow | `#ebc13d` |
-| ![bright_orange](https://singlecolorimage.com/get/f19058/16x16) | bright_orange | `#f19058` |
-| ![bright_red](https://singlecolorimage.com/get/ff665c/16x16) | bright_red | `#ff665c` |
+| ![bright_orange](https://singlecolorimage.com/get/f2955f/16x16) | bright_orange | `#f2955f` |
+| ![bright_red](https://singlecolorimage.com/get/ff8b83/16x16) | bright_red | `#ff8b83` |
 | ![bright_magenta](https://singlecolorimage.com/get/ff84cd/16x16) | bright_magenta | `#ff84cd` |
-| ![bright_violet](https://singlecolorimage.com/get/be9af5/16x16) | bright_violet | `#be9af5` |
-| ![bright_blue](https://singlecolorimage.com/get/58a3ff/16x16) | bright_blue | `#58a3ff` |
+| ![bright_violet](https://singlecolorimage.com/get/bf9bf5/16x16) | bright_violet | `#bf9bf5` |
+| ![bright_blue](https://singlecolorimage.com/get/6dafff/16x16) | bright_blue | `#6dafff` |
 | ![bright_teal](https://singlecolorimage.com/get/53d6c7/16x16) | bright_teal | `#53d6c7` |
 | ![bright_green](https://singlecolorimage.com/get/84c747/16x16) | bright_green | `#84c747` |
 
@@ -49,18 +49,18 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | | Token | Hex |
 |---|---|---|
 | ![black](https://singlecolorimage.com/get/1c1814/16x16) | black | `#1c1814` |
-| ![red](https://singlecolorimage.com/get/fa5750/16x16) | red | `#fa5750` |
-| ![green](https://singlecolorimage.com/get/75b938/16x16) | green | `#75b938` |
+| ![red](https://singlecolorimage.com/get/fc8c87/16x16) | red | `#fc8c87` |
+| ![green](https://singlecolorimage.com/get/78be39/16x16) | green | `#78be39` |
 | ![yellow](https://singlecolorimage.com/get/dbb32d/16x16) | yellow | `#dbb32d` |
-| ![blue](https://singlecolorimage.com/get/4695f7/16x16) | blue | `#4695f7` |
-| ![magenta](https://singlecolorimage.com/get/f275be/16x16) | magenta | `#f275be` |
+| ![blue](https://singlecolorimage.com/get/73aff9/16x16) | blue | `#73aff9` |
+| ![magenta](https://singlecolorimage.com/get/f489c7/16x16) | magenta | `#f489c7` |
 | ![cyan](https://singlecolorimage.com/get/41c7b9/16x16) | cyan | `#41c7b9` |
 | ![white](https://singlecolorimage.com/get/f5e8c7/16x16) | white | `#f5e8c7` |
 | ![bright_black](https://singlecolorimage.com/get/3a332b/16x16) | bright_black | `#3a332b` |
-| ![bright_red](https://singlecolorimage.com/get/ff665c/16x16) | bright_red | `#ff665c` |
+| ![bright_red](https://singlecolorimage.com/get/ff8b83/16x16) | bright_red | `#ff8b83` |
 | ![bright_green](https://singlecolorimage.com/get/84c747/16x16) | bright_green | `#84c747` |
 | ![bright_yellow](https://singlecolorimage.com/get/ebc13d/16x16) | bright_yellow | `#ebc13d` |
-| ![bright_blue](https://singlecolorimage.com/get/58a3ff/16x16) | bright_blue | `#58a3ff` |
+| ![bright_blue](https://singlecolorimage.com/get/6dafff/16x16) | bright_blue | `#6dafff` |
 | ![bright_magenta](https://singlecolorimage.com/get/ff84cd/16x16) | bright_magenta | `#ff84cd` |
 | ![bright_cyan](https://singlecolorimage.com/get/53d6c7/16x16) | bright_cyan | `#53d6c7` |
 | ![bright_white](https://singlecolorimage.com/get/fbf3db/16x16) | bright_white | `#fbf3db` |
@@ -74,7 +74,7 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | ![2](https://singlecolorimage.com/get/322b23/16x16) | 2 | `#322b23` |
 | ![3](https://singlecolorimage.com/get/3a332b/16x16) | 3 | `#3a332b` |
 | ![4](https://singlecolorimage.com/get/61574b/16x16) | 4 | `#61574b` |
-| ![5](https://singlecolorimage.com/get/8a7f6f/16x16) | 5 | `#8a7f6f` |
+| ![5](https://singlecolorimage.com/get/b2ab9f/16x16) | 5 | `#b2ab9f` |
 | ![6](https://singlecolorimage.com/get/b5a791/16x16) | 6 | `#b5a791` |
 | ![7](https://singlecolorimage.com/get/dbcbb1/16x16) | 7 | `#dbcbb1` |
 | ![8](https://singlecolorimage.com/get/f5e8c7/16x16) | 8 | `#f5e8c7` |
@@ -102,28 +102,28 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | ![border](https://singlecolorimage.com/get/e0d4b0/16x16) | border | `#e0d4b0` |
 | ![fg](https://singlecolorimage.com/get/3a2f22/16x16) | fg | `#3a2f22` |
 | ![fg_alt](https://singlecolorimage.com/get/2d241a/16x16) | fg_alt | `#2d241a` |
-| ![fg_muted](https://singlecolorimage.com/get/8a7f6f/16x16) | fg_muted | `#8a7f6f` |
+| ![fg_muted](https://singlecolorimage.com/get/786e61/16x16) | fg_muted | `#786e61` |
 
 **Accents**
 
 | | Token | Hex |
 |---|---|---|
-| ![yellow](https://singlecolorimage.com/get/ad8900/16x16) | yellow | `#ad8900` |
-| ![orange](https://singlecolorimage.com/get/c25d1e/16x16) | orange | `#c25d1e` |
+| ![yellow](https://singlecolorimage.com/get/896c00/16x16) | yellow | `#896c00` |
+| ![orange](https://singlecolorimage.com/get/b2551c/16x16) | orange | `#b2551c` |
 | ![red](https://singlecolorimage.com/get/d2212d/16x16) | red | `#d2212d` |
-| ![magenta](https://singlecolorimage.com/get/ca4898/16x16) | magenta | `#ca4898` |
-| ![violet](https://singlecolorimage.com/get/8762c6/16x16) | violet | `#8762c6` |
-| ![blue](https://singlecolorimage.com/get/0072d4/16x16) | blue | `#0072d4` |
-| ![teal](https://singlecolorimage.com/get/009c8f/16x16) | teal | `#009c8f` |
-| ![green](https://singlecolorimage.com/get/489100/16x16) | green | `#489100` |
-| ![bright_yellow](https://singlecolorimage.com/get/a78300/16x16) | bright_yellow | `#a78300` |
-| ![bright_orange](https://singlecolorimage.com/get/bb5617/16x16) | bright_orange | `#bb5617` |
+| ![magenta](https://singlecolorimage.com/get/c1388c/16x16) | magenta | `#c1388c` |
+| ![violet](https://singlecolorimage.com/get/815ac3/16x16) | violet | `#815ac3` |
+| ![blue](https://singlecolorimage.com/get/006fcf/16x16) | blue | `#006fcf` |
+| ![teal](https://singlecolorimage.com/get/007d73/16x16) | teal | `#007d73` |
+| ![green](https://singlecolorimage.com/get/3f7e00/16x16) | green | `#3f7e00` |
+| ![bright_yellow](https://singlecolorimage.com/get/896c00/16x16) | bright_yellow | `#896c00` |
+| ![bright_orange](https://singlecolorimage.com/get/b55316/16x16) | bright_orange | `#b55316` |
 | ![bright_red](https://singlecolorimage.com/get/cc1729/16x16) | bright_red | `#cc1729` |
-| ![bright_magenta](https://singlecolorimage.com/get/c44392/16x16) | bright_magenta | `#c44392` |
-| ![bright_violet](https://singlecolorimage.com/get/815cc0/16x16) | bright_violet | `#815cc0` |
+| ![bright_magenta](https://singlecolorimage.com/get/be3c8b/16x16) | bright_magenta | `#be3c8b` |
+| ![bright_violet](https://singlecolorimage.com/get/815bc0/16x16) | bright_violet | `#815bc0` |
 | ![bright_blue](https://singlecolorimage.com/get/006dce/16x16) | bright_blue | `#006dce` |
-| ![bright_teal](https://singlecolorimage.com/get/00978a/16x16) | bright_teal | `#00978a` |
-| ![bright_green](https://singlecolorimage.com/get/428b00/16x16) | bright_green | `#428b00` |
+| ![bright_teal](https://singlecolorimage.com/get/007d73/16x16) | bright_teal | `#007d73` |
+| ![bright_green](https://singlecolorimage.com/get/3c7e00/16x16) | bright_green | `#3c7e00` |
 
 **ANSI**
 
@@ -131,19 +131,19 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 |---|---|---|
 | ![black](https://singlecolorimage.com/get/3a2f22/16x16) | black | `#3a2f22` |
 | ![red](https://singlecolorimage.com/get/d2212d/16x16) | red | `#d2212d` |
-| ![green](https://singlecolorimage.com/get/489100/16x16) | green | `#489100` |
-| ![yellow](https://singlecolorimage.com/get/ad8900/16x16) | yellow | `#ad8900` |
-| ![blue](https://singlecolorimage.com/get/0072d4/16x16) | blue | `#0072d4` |
-| ![magenta](https://singlecolorimage.com/get/ca4898/16x16) | magenta | `#ca4898` |
-| ![cyan](https://singlecolorimage.com/get/009c8f/16x16) | cyan | `#009c8f` |
+| ![green](https://singlecolorimage.com/get/3f7e00/16x16) | green | `#3f7e00` |
+| ![yellow](https://singlecolorimage.com/get/896c00/16x16) | yellow | `#896c00` |
+| ![blue](https://singlecolorimage.com/get/006fcf/16x16) | blue | `#006fcf` |
+| ![magenta](https://singlecolorimage.com/get/c1388c/16x16) | magenta | `#c1388c` |
+| ![cyan](https://singlecolorimage.com/get/007d73/16x16) | cyan | `#007d73` |
 | ![white](https://singlecolorimage.com/get/faf3e0/16x16) | white | `#faf3e0` |
-| ![bright_black](https://singlecolorimage.com/get/8a7f6f/16x16) | bright_black | `#8a7f6f` |
+| ![bright_black](https://singlecolorimage.com/get/786e61/16x16) | bright_black | `#786e61` |
 | ![bright_red](https://singlecolorimage.com/get/cc1729/16x16) | bright_red | `#cc1729` |
-| ![bright_green](https://singlecolorimage.com/get/428b00/16x16) | bright_green | `#428b00` |
-| ![bright_yellow](https://singlecolorimage.com/get/a78300/16x16) | bright_yellow | `#a78300` |
+| ![bright_green](https://singlecolorimage.com/get/3c7e00/16x16) | bright_green | `#3c7e00` |
+| ![bright_yellow](https://singlecolorimage.com/get/896c00/16x16) | bright_yellow | `#896c00` |
 | ![bright_blue](https://singlecolorimage.com/get/006dce/16x16) | bright_blue | `#006dce` |
-| ![bright_magenta](https://singlecolorimage.com/get/c44392/16x16) | bright_magenta | `#c44392` |
-| ![bright_cyan](https://singlecolorimage.com/get/00978a/16x16) | bright_cyan | `#00978a` |
+| ![bright_magenta](https://singlecolorimage.com/get/be3c8b/16x16) | bright_magenta | `#be3c8b` |
+| ![bright_cyan](https://singlecolorimage.com/get/007d73/16x16) | bright_cyan | `#007d73` |
 | ![bright_white](https://singlecolorimage.com/get/2d241a/16x16) | bright_white | `#2d241a` |
 
 **Neutral ramp**
@@ -153,7 +153,7 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | ![0](https://singlecolorimage.com/get/3a2f22/16x16) | 0 | `#3a2f22` |
 | ![1](https://singlecolorimage.com/get/473c2f/16x16) | 1 | `#473c2f` |
 | ![2](https://singlecolorimage.com/get/61574b/16x16) | 2 | `#61574b` |
-| ![3](https://singlecolorimage.com/get/8a7f6f/16x16) | 3 | `#8a7f6f` |
+| ![3](https://singlecolorimage.com/get/786e61/16x16) | 3 | `#786e61` |
 | ![4](https://singlecolorimage.com/get/b5a791/16x16) | 4 | `#b5a791` |
 | ![5](https://singlecolorimage.com/get/e0d4b0/16x16) | 5 | `#e0d4b0` |
 | ![6](https://singlecolorimage.com/get/ece3cc/16x16) | 6 | `#ece3cc` |
@@ -166,7 +166,7 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 
 | | Token | Hex |
 |---|---|---|
-| ![cursor](https://singlecolorimage.com/get/ad8900/16x16) | cursor | `#ad8900` |
+| ![cursor](https://singlecolorimage.com/get/896c00/16x16) | cursor | `#896c00` |
 | ![cursor_text](https://singlecolorimage.com/get/faf3e0/16x16) | cursor_text | `#faf3e0` |
 | ![selection_bg](https://singlecolorimage.com/get/ece3cc/16x16) | selection_bg | `#ece3cc` |
 | ![selection_fg](https://singlecolorimage.com/get/2d241a/16x16) | selection_fg | `#2d241a` |
@@ -176,7 +176,7 @@ A warm, readable colorscheme for the terminal generation. Two variants — `bru-
 | Category | Tools |
 |---|---|
 | Terminals | Ghostty · Alacritty · Kitty · WezTerm · iTerm2 · foot · Windows Terminal |
-| Editors | Neovim (Lua) · Vim · VS Code · IntelliJ / JetBrains · Emacs · Zed |
+| Editors | Neovim (Lua) · Vim · VS Code · IntelliJ / JetBrains · Emacs · Zed · Fresh |
 | Apps | Claude Code · Chrome · Firefox · [Obsidian](https://github.com/kmf/obsidian-bru) · opencode |
 | Desktop | COSMIC · [Omarchy](https://github.com/kmf/omarchy-bru-espresso-theme) |
 | Dev tools | bat · fzf · tmux · btop · lazygit · k9s · yazi |
@@ -195,6 +195,7 @@ git clone https://github.com/kmf/bru ~/.local/share/bru
 - **Ghostty** → `cp terminals/ghostty/bru-espresso ~/.config/ghostty/themes/bru-espresso`
 - **Neovim** → `{ "kmf/bru.nvim" }` in your plugin manager, then `colorscheme bru-espresso`
 - **Zed** → `cp editors/zed/bru.json ~/.config/zed/themes/`
+- **Fresh** → `cp editors/fresh/bru-*.json ~/.config/fresh/themes/`
 - **tmux** → `source-file ~/.local/share/bru/tools/tmux/bru-espresso.tmux` in your `.tmux.conf`
 - **bat** → `cp tools/bat/bru-espresso.tmTheme ~/.config/bat/themes/ && bat cache --build`
 

@@ -28,7 +28,7 @@ A paired dark/light colorscheme that combines:
 
 - **Warm coffee-toned backgrounds** (brown/sepia, not teal or grey) — a departure from Solarized and Selenized, which sit in the teal-blue family.
 - **Cream foreground** (Gruvbox-adjacent) that carries warmth through typography rather than through accent desaturation.
-- **Selenized-bright accent hues** — WCAG-tuned accents that pop against warm backgrounds without feeling neon.
+- **Selenized-bright accent hues** — Espresso accents meet WCAG AAA; Latte accents are AA-nudged from the originals so they stay colorful on cream.
 
 Bru is for people who spend a lot of time in terminals and editors and want something that feels warm without feeling muddy, and readable without feeling clinical.
 
@@ -48,26 +48,26 @@ Warm near-black base with cream text and bright, crisp accents.
 | `--bru-border` | `#3a332b` | Dividers, subtle borders |
 | `--bru-fg` | `#f5e8c7` | Primary text — cream |
 | `--bru-fg-alt` | `#fbf3db` | Emphasized text — brighter cream |
-| `--bru-fg-muted` | `#8a7f6f` | Comments, secondary text, inactive UI |
+| `--bru-fg-muted` | `#b2ab9f` | Comments, secondary text, inactive UI |
 
 ### Accents
 
 | Token | Hex | Role |
 |---|---|---|
 | `--bru-yellow` | `#dbb32d` | Primary accent, warnings, active states, streaks |
-| `--bru-orange` | `#ed8649` | Highlights, secondary emphasis |
-| `--bru-red` | `#fa5750` | Errors, destructive actions, critical values |
-| `--bru-magenta` | `#f275be` | Special syntax, rare markers |
-| `--bru-violet` | `#af88eb` | Types, XP / gamification markers |
-| `--bru-blue` | `#4695f7` | Links, informational states, primary interactive |
+| `--bru-orange` | `#ef9762` | Highlights, secondary emphasis |
+| `--bru-red` | `#fc8c87` | Errors, destructive actions, critical values |
+| `--bru-magenta` | `#f489c7` | Special syntax, rare markers |
+| `--bru-violet` | `#bd9dee` | Types, XP / gamification markers |
+| `--bru-blue` | `#73aff9` | Links, informational states, primary interactive |
 | `--bru-teal` | `#41c7b9` | Success indicators, shields, constants |
-| `--bru-green` | `#75b938` | Strings, success states, positive deltas |
+| `--bru-green` | `#78be39` | Strings, success states, positive deltas |
 | `--bru-bright-yellow` | `#ebc13d` | Bright variant of yellow |
-| `--bru-bright-orange` | `#f19058` | Bright variant of orange |
-| `--bru-bright-red` | `#ff665c` | Bright variant of red |
+| `--bru-bright-orange` | `#f2955f` | Bright variant of orange |
+| `--bru-bright-red` | `#ff8b83` | Bright variant of red |
 | `--bru-bright-magenta` | `#ff84cd` | Bright variant of magenta |
-| `--bru-bright-violet` | `#be9af5` | Bright variant of violet |
-| `--bru-bright-blue` | `#58a3ff` | Bright variant of blue |
+| `--bru-bright-violet` | `#bf9bf5` | Bright variant of violet |
+| `--bru-bright-blue` | `#6dafff` | Bright variant of blue |
 | `--bru-bright-teal` | `#53d6c7` | Bright variant of teal |
 | `--bru-bright-green` | `#84c747` | Bright variant of green |
 
@@ -82,7 +82,7 @@ Warm near-black base with cream text and bright, crisp accents.
 | 2 | `#322b23` | bg-hi |
 | 3 | `#3a332b` | border |
 | 4 | `#61574b` | — |
-| 5 | `#8a7f6f` | fg-muted |
+| 5 | `#b2ab9f` | fg-muted |
 | 6 | `#b5a791` | — |
 | 7 | `#dbcbb1` | — |
 | 8 | `#f5e8c7` | fg |
@@ -105,28 +105,28 @@ Warm sepia cream base with dark coffee text and darkened, contrast-safe accents.
 | `--bru-border` | `#e0d4b0` | Dividers, subtle borders |
 | `--bru-fg` | `#3a2f22` | Primary text — warm dark brown |
 | `--bru-fg-alt` | `#2d241a` | Emphasized text — deeper coffee |
-| `--bru-fg-muted` | `#8a7f6f` | Comments, secondary text, inactive UI (shared with Espresso) |
+| `--bru-fg-muted` | `#786e61` | Comments, secondary text, inactive UI (AA-nudged; Espresso uses `#b2ab9f`) |
 
 ### Accents
 
 | Token | Hex | Role |
 |---|---|---|
-| `--bru-yellow` | `#ad8900` | Primary accent, warnings, active states, streaks |
-| `--bru-orange` | `#c25d1e` | Highlights, secondary emphasis |
+| `--bru-yellow` | `#896c00` | Primary accent, warnings, active states, streaks |
+| `--bru-orange` | `#b2551c` | Highlights, secondary emphasis |
 | `--bru-red` | `#d2212d` | Errors, destructive actions, critical values |
-| `--bru-magenta` | `#ca4898` | Special syntax, rare markers |
-| `--bru-violet` | `#8762c6` | Types, XP / gamification markers |
-| `--bru-blue` | `#0072d4` | Links, informational states, primary interactive |
-| `--bru-teal` | `#009c8f` | Success indicators, shields, constants |
-| `--bru-green` | `#489100` | Strings, success states, positive deltas |
-| `--bru-bright-yellow` | `#a78300` | Bright variant of yellow |
-| `--bru-bright-orange` | `#bb5617` | Bright variant of orange |
+| `--bru-magenta` | `#c1388c` | Special syntax, rare markers |
+| `--bru-violet` | `#815ac3` | Types, XP / gamification markers |
+| `--bru-blue` | `#006fcf` | Links, informational states, primary interactive |
+| `--bru-teal` | `#007d73` | Success indicators, shields, constants |
+| `--bru-green` | `#3f7e00` | Strings, success states, positive deltas |
+| `--bru-bright-yellow` | `#896c00` | Bright variant of yellow |
+| `--bru-bright-orange` | `#b55316` | Bright variant of orange |
 | `--bru-bright-red` | `#cc1729` | Bright variant of red |
-| `--bru-bright-magenta` | `#c44392` | Bright variant of magenta |
-| `--bru-bright-violet` | `#815cc0` | Bright variant of violet |
+| `--bru-bright-magenta` | `#be3c8b` | Bright variant of magenta |
+| `--bru-bright-violet` | `#815bc0` | Bright variant of violet |
 | `--bru-bright-blue` | `#006dce` | Bright variant of blue |
-| `--bru-bright-teal` | `#00978a` | Bright variant of teal |
-| `--bru-bright-green` | `#428b00` | Bright variant of green |
+| `--bru-bright-teal` | `#007d73` | Bright variant of teal |
+| `--bru-bright-green` | `#3c7e00` | Bright variant of green |
 
 ### Neutral ramp
 
@@ -137,7 +137,7 @@ Warm sepia cream base with dark coffee text and darkened, contrast-safe accents.
 | 0 | `#3a2f22` | fg |
 | 1 | `#473c2f` | — |
 | 2 | `#61574b` | — |
-| 3 | `#8a7f6f` | fg-muted |
+| 3 | `#786e61` | fg-muted |
 | 4 | `#b5a791` | — |
 | 5 | `#e0d4b0` | border |
 | 6 | `#ece3cc` | bg-hi |
@@ -157,18 +157,18 @@ For terminal emulator configs (Ghostty, Alacritty, Kitty, WezTerm, iTerm2, etc.)
 | ANSI | Name | Hex |
 |---|---|---|
 | 0 | black | `#1c1814` |
-| 1 | red | `#fa5750` |
-| 2 | green | `#75b938` |
+| 1 | red | `#fc8c87` |
+| 2 | green | `#78be39` |
 | 3 | yellow | `#dbb32d` |
-| 4 | blue | `#4695f7` |
-| 5 | magenta | `#f275be` |
+| 4 | blue | `#73aff9` |
+| 5 | magenta | `#f489c7` |
 | 6 | cyan | `#41c7b9` |
 | 7 | white | `#f5e8c7` |
 | 8 | bright black | `#3a332b` |
-| 9 | bright red | `#ff665c` |
+| 9 | bright red | `#ff8b83` |
 | 10 | bright green | `#84c747` |
 | 11 | bright yellow | `#ebc13d` |
-| 12 | bright blue | `#58a3ff` |
+| 12 | bright blue | `#6dafff` |
 | 13 | bright magenta | `#ff84cd` |
 | 14 | bright cyan | `#53d6c7` |
 | 15 | bright white | `#fbf3db` |
@@ -183,23 +183,23 @@ For terminal emulator configs (Ghostty, Alacritty, Kitty, WezTerm, iTerm2, etc.)
 |---|---|---|
 | 0 | black | `#3a2f22` |
 | 1 | red | `#d2212d` |
-| 2 | green | `#489100` |
-| 3 | yellow | `#ad8900` |
-| 4 | blue | `#0072d4` |
-| 5 | magenta | `#ca4898` |
-| 6 | cyan | `#009c8f` |
+| 2 | green | `#3f7e00` |
+| 3 | yellow | `#896c00` |
+| 4 | blue | `#006fcf` |
+| 5 | magenta | `#c1388c` |
+| 6 | cyan | `#007d73` |
 | 7 | white | `#faf3e0` |
-| 8 | bright black | `#8a7f6f` |
+| 8 | bright black | `#786e61` |
 | 9 | bright red | `#cc1729` |
-| 10 | bright green | `#428b00` |
-| 11 | bright yellow | `#a78300` |
+| 10 | bright green | `#3c7e00` |
+| 11 | bright yellow | `#896c00` |
 | 12 | bright blue | `#006dce` |
-| 13 | bright magenta | `#c44392` |
-| 14 | bright cyan | `#00978a` |
+| 13 | bright magenta | `#be3c8b` |
+| 14 | bright cyan | `#007d73` |
 | 15 | bright white | `#2d241a` |
 | — | foreground | `#3a2f22` |
 | — | background | `#faf3e0` |
-| — | cursor | `#ad8900` |
+| — | cursor | `#896c00` |
 | — | selection bg | `#ece3cc` |
 
 ---
@@ -210,44 +210,44 @@ Reference for editor/LSP theme authors.
 
 | Syntax element | bru-espresso | bru-latte | Token |
 |---|---|---|---|
-| Comments | `#8a7f6f` | `#8a7f6f` | `fg-muted` |
-| Strings | `#75b938` | `#489100` | `green` |
-| Numbers | `#41c7b9` | `#009c8f` | `teal` |
-| Booleans / null | `#ed8649` | `#c25d1e` | `orange` |
-| Keywords (`if`, `return`, `class`) | `#fa5750` | `#d2212d` | `red` |
-| Functions / methods | `#4695f7` | `#0072d4` | `blue` |
-| Types / classes | `#af88eb` | `#8762c6` | `violet` |
-| Constants / macros | `#ed8649` | `#c25d1e` | `orange` |
+| Comments | `#b2ab9f` | `#786e61` | `fg-muted` |
+| Strings | `#78be39` | `#3f7e00` | `green` |
+| Numbers | `#41c7b9` | `#007d73` | `teal` |
+| Booleans / null | `#ef9762` | `#b2551c` | `orange` |
+| Keywords (`if`, `return`, `class`) | `#fc8c87` | `#d2212d` | `red` |
+| Functions / methods | `#73aff9` | `#006fcf` | `blue` |
+| Types / classes | `#bd9dee` | `#815ac3` | `violet` |
+| Constants / macros | `#ef9762` | `#b2551c` | `orange` |
 | Operators / punctuation | `#f5e8c7` | `#3a2f22` | `fg` |
 | Variables / identifiers | `#f5e8c7` | `#3a2f22` | `fg` |
-| Tags (HTML/JSX) | `#fa5750` | `#d2212d` | `red` |
-| Attributes | `#dbb32d` | `#ad8900` | `yellow` |
-| Special chars / regex | `#f275be` | `#ca4898` | `magenta` |
+| Tags (HTML/JSX) | `#fc8c87` | `#d2212d` | `red` |
+| Attributes | `#dbb32d` | `#896c00` | `yellow` |
+| Special chars / regex | `#f489c7` | `#c1388c` | `magenta` |
 
 ### Ansible / YAML mapping
 
 | Element | bru-espresso | bru-latte | Token |
 |---|---|---|---|
-| YAML keys | `#4695f7` | `#0072d4` | `blue` |
-| String values | `#75b938` | `#489100` | `green` |
-| Numbers / ports / intervals | `#41c7b9` | `#009c8f` | `teal` |
-| Booleans / null | `#ed8649` | `#c25d1e` | `orange` |
-| Module names (`ansible.builtin.*`) | `#fa5750` | `#d2212d` | `red` |
-| Task `name:` values | `#dbb32d` | `#ad8900` | `yellow` |
-| List markers (`-`) | `#dbb32d` | `#ad8900` | `yellow` |
-| Jinja variables | `#af88eb` | `#8762c6` | `violet` |
-| Jinja delimiters (`{{ }}`) | `#f275be` | `#ca4898` | `magenta` |
+| YAML keys | `#73aff9` | `#006fcf` | `blue` |
+| String values | `#78be39` | `#3f7e00` | `green` |
+| Numbers / ports / intervals | `#41c7b9` | `#007d73` | `teal` |
+| Booleans / null | `#ef9762` | `#b2551c` | `orange` |
+| Module names (`ansible.builtin.*`) | `#fc8c87` | `#d2212d` | `red` |
+| Task `name:` values | `#dbb32d` | `#896c00` | `yellow` |
+| List markers (`-`) | `#dbb32d` | `#896c00` | `yellow` |
+| Jinja variables | `#bd9dee` | `#815ac3` | `violet` |
+| Jinja delimiters (`{{ }}`) | `#f489c7` | `#c1388c` | `magenta` |
 
 ### Ansible output mapping
 
 | State | bru-espresso | bru-latte | Token |
 |---|---|---|---|
-| `ok:` | `#75b938` | `#489100` | `green` |
-| `changed:` | `#dbb32d` | `#ad8900` | `yellow` |
-| `failed:` / errors | `#fa5750` | `#d2212d` | `red` |
-| `skipping:` | `#41c7b9` | `#009c8f` | `teal` |
-| `TASK [...]` headers | `#4695f7` | `#0072d4` | `blue` |
-| Hostnames | `#af88eb` | `#8762c6` | `violet` |
+| `ok:` | `#78be39` | `#3f7e00` | `green` |
+| `changed:` | `#dbb32d` | `#896c00` | `yellow` |
+| `failed:` / errors | `#fc8c87` | `#d2212d` | `red` |
+| `skipping:` | `#41c7b9` | `#007d73` | `teal` |
+| `TASK [...]` headers | `#73aff9` | `#006fcf` | `blue` |
+| Hostnames | `#bd9dee` | `#815ac3` | `violet` |
 
 ---
 
@@ -257,14 +257,14 @@ For application UI (not just syntax).
 
 | Role | bru-espresso | bru-latte |
 |---|---|---|
-| Success | `#75b938` (green) | `#489100` (green) |
-| Info | `#4695f7` (blue) | `#0072d4` (blue) |
-| Warning | `#dbb32d` (yellow) | `#ad8900` (yellow) |
-| Danger / Error | `#fa5750` (red) | `#d2212d` (red) |
-| Accent / Focus | `#41c7b9` (teal) | `#009c8f` (teal) |
-| Emphasis | `#af88eb` (violet) | `#8762c6` (violet) |
-| Highlight | `#ed8649` (orange) | `#c25d1e` (orange) |
-| Special | `#f275be` (magenta) | `#ca4898` (magenta) |
+| Success | `#78be39` (green) | `#3f7e00` (green) |
+| Info | `#73aff9` (blue) | `#006fcf` (blue) |
+| Warning | `#dbb32d` (yellow) | `#896c00` (yellow) |
+| Danger / Error | `#fc8c87` (red) | `#d2212d` (red) |
+| Accent / Focus | `#41c7b9` (teal) | `#007d73` (teal) |
+| Emphasis | `#bd9dee` (violet) | `#815ac3` (violet) |
+| Highlight | `#ef9762` (orange) | `#b2551c` (orange) |
+| Special | `#f489c7` (magenta) | `#c1388c` (magenta) |
 
 ---
 
@@ -281,16 +281,16 @@ Drop-in block for any web project.
   --bru-border:    #3a332b;
   --bru-fg:        #f5e8c7;
   --bru-fg-alt:    #fbf3db;
-  --bru-fg-muted:  #8a7f6f;
+  --bru-fg-muted:  #b2ab9f;
 
   --bru-yellow:    #dbb32d;
-  --bru-orange:    #ed8649;
-  --bru-red:       #fa5750;
-  --bru-magenta:   #f275be;
-  --bru-violet:    #af88eb;
-  --bru-blue:      #4695f7;
+  --bru-orange:    #ef9762;
+  --bru-red:       #fc8c87;
+  --bru-magenta:   #f489c7;
+  --bru-violet:    #bd9dee;
+  --bru-blue:      #73aff9;
   --bru-teal:      #41c7b9;
-  --bru-green:     #75b938;
+  --bru-green:     #78be39;
 }
 
 [data-theme="bru-latte"] {
@@ -301,16 +301,16 @@ Drop-in block for any web project.
   --bru-border:    #e0d4b0;
   --bru-fg:        #3a2f22;
   --bru-fg-alt:    #2d241a;
-  --bru-fg-muted:  #8a7f6f;
+  --bru-fg-muted:  #786e61;
 
-  --bru-yellow:    #ad8900;
-  --bru-orange:    #c25d1e;
+  --bru-yellow:    #896c00;
+  --bru-orange:    #b2551c;
   --bru-red:       #d2212d;
-  --bru-magenta:   #ca4898;
-  --bru-violet:    #8762c6;
-  --bru-blue:      #0072d4;
-  --bru-teal:      #009c8f;
-  --bru-green:     #489100;
+  --bru-magenta:   #c1388c;
+  --bru-violet:    #815ac3;
+  --bru-blue:      #006fcf;
+  --bru-teal:      #007d73;
+  --bru-green:     #3f7e00;
 }
 
 /* Optional: auto-switch with system preference */
@@ -322,15 +322,15 @@ Drop-in block for any web project.
     --bru-border:    #e0d4b0;
     --bru-fg:        #3a2f22;
     --bru-fg-alt:    #2d241a;
-    --bru-fg-muted:  #8a7f6f;
-    --bru-yellow:    #ad8900;
-    --bru-orange:    #c25d1e;
+    --bru-fg-muted:  #786e61;
+    --bru-yellow:    #896c00;
+    --bru-orange:    #b2551c;
     --bru-red:       #d2212d;
-    --bru-magenta:   #ca4898;
-    --bru-violet:    #8762c6;
-    --bru-blue:      #0072d4;
-    --bru-teal:      #009c8f;
-    --bru-green:     #489100;
+    --bru-magenta:   #c1388c;
+    --bru-violet:    #815ac3;
+    --bru-blue:      #006fcf;
+    --bru-teal:      #007d73;
+    --bru-green:     #3f7e00;
   }
 }
 ```
@@ -344,7 +344,7 @@ For theme build pipelines.
 ```json
 {
   "name": "Bru",
-  "version": "1.0",
+  "version": "1.1.0",
   "variants": {
     "bru-espresso": {
       "type": "dark",
@@ -355,44 +355,44 @@ For theme build pipelines.
         "border":   "#3a332b",
         "fg":       "#f5e8c7",
         "fg_alt":   "#fbf3db",
-        "fg_muted": "#8a7f6f"
+        "fg_muted": "#b2ab9f"
       },
       "neutral_ramp": [
         "#1c1814", "#26211c", "#322b23", "#3a332b", "#61574b",
-        "#8a7f6f", "#b5a791", "#dbcbb1", "#f5e8c7", "#fbf3db", "#fffad8"
+        "#b2ab9f", "#c4b79a", "#dbcbb1", "#f5e8c7", "#fbf3db", "#fffad8"
       ],
       "accents": {
         "yellow":         "#dbb32d",
-        "orange":         "#ed8649",
-        "red":            "#fa5750",
-        "magenta":        "#f275be",
-        "violet":         "#af88eb",
-        "blue":           "#4695f7",
+        "orange":         "#ef9762",
+        "red":            "#fc8c87",
+        "magenta":        "#f489c7",
+        "violet":         "#bd9dee",
+        "blue":           "#73aff9",
         "teal":           "#41c7b9",
-        "green":          "#75b938",
+        "green":          "#78be39",
         "bright_yellow":  "#ebc13d",
-        "bright_orange":  "#f19058",
-        "bright_red":     "#ff665c",
+        "bright_orange":  "#f2955f",
+        "bright_red":     "#ff8b83",
         "bright_magenta": "#ff84cd",
-        "bright_violet":  "#be9af5",
-        "bright_blue":    "#58a3ff",
+        "bright_violet":  "#bf9bf5",
+        "bright_blue":    "#6dafff",
         "bright_teal":    "#53d6c7",
         "bright_green":   "#84c747"
       },
       "ansi": {
         "black":          "#1c1814",
-        "red":            "#fa5750",
-        "green":          "#75b938",
+        "red":            "#fc8c87",
+        "green":          "#78be39",
         "yellow":         "#dbb32d",
-        "blue":           "#4695f7",
-        "magenta":        "#f275be",
+        "blue":           "#73aff9",
+        "magenta":        "#f489c7",
         "cyan":           "#41c7b9",
         "white":          "#f5e8c7",
         "bright_black":   "#3a332b",
-        "bright_red":     "#ff665c",
+        "bright_red":     "#ff8b83",
         "bright_green":   "#84c747",
         "bright_yellow":  "#ebc13d",
-        "bright_blue":    "#58a3ff",
+        "bright_blue":    "#6dafff",
         "bright_magenta": "#ff84cd",
         "bright_cyan":    "#53d6c7",
         "bright_white":   "#fbf3db"
@@ -413,50 +413,50 @@ For theme build pipelines.
         "border":   "#e0d4b0",
         "fg":       "#3a2f22",
         "fg_alt":   "#2d241a",
-        "fg_muted": "#8a7f6f"
+        "fg_muted": "#786e61"
       },
       "neutral_ramp": [
-        "#3a2f22", "#473c2f", "#61574b", "#8a7f6f", "#b5a791",
+        "#3a2f22", "#473c2f", "#61574b", "#786e61", "#b5a791",
         "#e0d4b0", "#ece3cc", "#f3ead0", "#faf3e0", "#fdf7e7", "#fffaef"
       ],
       "accents": {
-        "yellow":         "#ad8900",
-        "orange":         "#c25d1e",
+        "yellow":         "#896c00",
+        "orange":         "#b2551c",
         "red":            "#d2212d",
-        "magenta":        "#ca4898",
-        "violet":         "#8762c6",
-        "blue":           "#0072d4",
-        "teal":           "#009c8f",
-        "green":          "#489100",
-        "bright_yellow":  "#a78300",
-        "bright_orange":  "#bb5617",
+        "magenta":        "#c1388c",
+        "violet":         "#815ac3",
+        "blue":           "#006fcf",
+        "teal":           "#007d73",
+        "green":          "#3f7e00",
+        "bright_yellow":  "#896c00",
+        "bright_orange":  "#b55316",
         "bright_red":     "#cc1729",
-        "bright_magenta": "#c44392",
-        "bright_violet":  "#815cc0",
+        "bright_magenta": "#be3c8b",
+        "bright_violet":  "#815bc0",
         "bright_blue":    "#006dce",
-        "bright_teal":    "#00978a",
-        "bright_green":   "#428b00"
+        "bright_teal":    "#007d73",
+        "bright_green":   "#3c7e00"
       },
       "ansi": {
         "black":          "#3a2f22",
         "red":            "#d2212d",
-        "green":          "#489100",
-        "yellow":         "#ad8900",
-        "blue":           "#0072d4",
-        "magenta":        "#ca4898",
-        "cyan":           "#009c8f",
+        "green":          "#3f7e00",
+        "yellow":         "#896c00",
+        "blue":           "#006fcf",
+        "magenta":        "#c1388c",
+        "cyan":           "#007d73",
         "white":          "#faf3e0",
-        "bright_black":   "#8a7f6f",
+        "bright_black":   "#786e61",
         "bright_red":     "#cc1729",
-        "bright_green":   "#428b00",
-        "bright_yellow":  "#a78300",
+        "bright_green":   "#3c7e00",
+        "bright_yellow":  "#896c00",
         "bright_blue":    "#006dce",
-        "bright_magenta": "#c44392",
-        "bright_cyan":    "#00978a",
+        "bright_magenta": "#be3c8b",
+        "bright_cyan":    "#007d73",
         "bright_white":   "#2d241a"
       },
       "ui": {
-        "cursor":       "#ad8900",
+        "cursor":       "#896c00",
         "cursor_text":  "#faf3e0",
         "selection_bg": "#ece3cc",
         "selection_fg": "#2d241a"

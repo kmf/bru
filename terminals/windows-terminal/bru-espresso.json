@@ -5,11 +5,11 @@
   "cursorColor": "#DBB32D",
   "selectionBackground": "#322B23",
   "black":   "#1C1814", "brightBlack":   "#3A332B",
-  "red":     "#FA5750", "brightRed":     "#FF665C",
-  "green":   "#75B938", "brightGreen":   "#84C747",
+  "red":     "#fc8c87", "brightRed":     "#ff8b83",
+  "green":   "#78be39", "brightGreen":   "#84C747",
   "yellow":  "#DBB32D", "brightYellow":  "#EBC13D",
-  "blue":    "#4695F7", "brightBlue":    "#58A3FF",
-  "purple":  "#F275BE", "brightPurple":  "#FF84CD",
+  "blue":    "#73aff9", "brightBlue":    "#6dafff",
+  "purple":  "#f489c7", "brightPurple":  "#FF84CD",
   "cyan":    "#41C7B9", "brightCyan":    "#53D6C7",
   "white":   "#F5E8C7", "brightWhite":   "#FBF3DB"
 }

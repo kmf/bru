@@ -11,14 +11,14 @@ Bru theme for [Dank Material Shell](https://github.com/AvengeMedia/dms-plugin-re
 
 8 accent colors, each selectable per-flavor:
 
-- **Yellow** (default) — `#dbb32d` / `#ad8900`
-- **Orange** — `#ed8649` / `#c25d1e`
-- **Red** — `#fa5750` / `#d2212d`
-- **Magenta** — `#f275be` / `#ca4898`
-- **Violet** — `#af88eb` / `#8762c6`
-- **Blue** — `#4695f7` / `#0072d4`
-- **Teal** — `#41c7b9` / `#009c8f`
-- **Green** — `#75b938` / `#489100`
+- **Yellow** (default) — `#dbb32d` / `#896c00`
+- **Orange** — `#ef9762` / `#b2551c`
+- **Red** — `#fc8c87` / `#d2212d`
+- **Magenta** — `#f489c7` / `#c1388c`
+- **Violet** — `#bd9dee` / `#815ac3`
+- **Blue** — `#73aff9` / `#006fcf`
+- **Teal** — `#41c7b9` / `#007d73`
+- **Green** — `#78be39` / `#3f7e00`
 
 This gives 2 flavors × 8 accents = 16 combinations, each with dark/light mode support.
 

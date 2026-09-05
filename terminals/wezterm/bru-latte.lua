@@ -4,9 +4,9 @@
 return {
   foreground    = "#3a2f22",
   background    = "#faf3e0",
-  cursor_bg     = "#ad8900",
+  cursor_bg     = "#896c00",
   cursor_fg     = "#faf3e0",
-  cursor_border = "#ad8900",
+  cursor_border = "#896c00",
 
   selection_fg  = "#2d241a",
   selection_bg  = "#ece3cc",
@@ -17,21 +17,21 @@ return {
   ansi = {
     "#3a2f22",
     "#d2212d",
-    "#489100",
-    "#ad8900",
-    "#0072d4",
-    "#ca4898",
-    "#009c8f",
+    "#3f7e00",
+    "#896c00",
+    "#006fcf",
+    "#c1388c",
+    "#007d73",
     "#faf3e0",
   },
   brights = {
-    "#8a7f6f",
+    "#786e61",
     "#cc1729",
-    "#428b00",
-    "#a78300",
+    "#3c7e00",
+    "#896c00",
     "#006dce",
-    "#c44392",
-    "#00978a",
+    "#be3c8b",
+    "#007d73",
     "#2d241a",
   },
 
@@ -39,12 +39,12 @@ return {
     background = "#faf3e0",
     active_tab = {
       bg_color = "#f3ead0",
-      fg_color = "#ad8900",
+      fg_color = "#896c00",
       intensity = "Bold",
     },
     inactive_tab = {
       bg_color = "#faf3e0",
-      fg_color = "#8a7f6f",
+      fg_color = "#786e61",
     },
     inactive_tab_hover = {
       bg_color = "#f3ead0",
@@ -52,7 +52,7 @@ return {
     },
     new_tab = {
       bg_color = "#faf3e0",
-      fg_color = "#8a7f6f",
+      fg_color = "#786e61",
     },
   },
 }

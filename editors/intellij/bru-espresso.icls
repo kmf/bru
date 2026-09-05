@@ -23,17 +23,17 @@
     <option name="TEARLINE_COLOR" value="3a332b"/>
     <option name="WHITESPACES" value="3a332b"/>
 
-    <option name="ADDED_LINES_COLOR" value="75b938"/>
+    <option name="ADDED_LINES_COLOR" value="78be39"/>
     <option name="MODIFIED_LINES_COLOR" value="dbb32d"/>
-    <option name="DELETED_LINES_COLOR" value="fa5750"/>
+    <option name="DELETED_LINES_COLOR" value="fc8c87"/>
     <option name="WHITESPACES_MODIFIED_LINES_COLOR" value="322b23"/>
 
     <option name="DIFF_SEPARATORS_BACKGROUND" value="26211c"/>
 
-    <option name="FILESTATUS_ADDED" value="75b938"/>
-    <option name="FILESTATUS_DELETED" value="fa5750"/>
+    <option name="FILESTATUS_ADDED" value="78be39"/>
+    <option name="FILESTATUS_DELETED" value="fc8c87"/>
     <option name="FILESTATUS_MODIFIED" value="dbb32d"/>
-    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="4695f7"/>
+    <option name="FILESTATUS_NOT_CHANGED_IMMEDIATE" value="73aff9"/>
     <option name="FILESTATUS_UNKNOWN" value="41c7b9"/>
 
     <option name="NOTIFICATION_BACKGROUND" value="26211c"/>
@@ -42,24 +42,24 @@
 
     <option name="CONSOLE_BLACK_OUTPUT" value="1c1814"/>
     <option name="CONSOLE_DARKGRAY_OUTPUT" value="3a332b"/>
-    <option name="CONSOLE_RED_OUTPUT" value="fa5750"/>
-    <option name="CONSOLE_RED_BRIGHT_OUTPUT" value="ff665c"/>
-    <option name="CONSOLE_GREEN_OUTPUT" value="75b938"/>
+    <option name="CONSOLE_RED_OUTPUT" value="fc8c87"/>
+    <option name="CONSOLE_RED_BRIGHT_OUTPUT" value="ff8b83"/>
+    <option name="CONSOLE_GREEN_OUTPUT" value="78be39"/>
     <option name="CONSOLE_GREEN_BRIGHT_OUTPUT" value="84c747"/>
     <option name="CONSOLE_YELLOW_OUTPUT" value="dbb32d"/>
     <option name="CONSOLE_YELLOW_BRIGHT_OUTPUT" value="ebc13d"/>
-    <option name="CONSOLE_BLUE_OUTPUT" value="4695f7"/>
-    <option name="CONSOLE_BLUE_BRIGHT_OUTPUT" value="58a3ff"/>
-    <option name="CONSOLE_MAGENTA_OUTPUT" value="f275be"/>
+    <option name="CONSOLE_BLUE_OUTPUT" value="73aff9"/>
+    <option name="CONSOLE_BLUE_BRIGHT_OUTPUT" value="6dafff"/>
+    <option name="CONSOLE_MAGENTA_OUTPUT" value="f489c7"/>
     <option name="CONSOLE_MAGENTA_BRIGHT_OUTPUT" value="ff84cd"/>
     <option name="CONSOLE_CYAN_OUTPUT" value="41c7b9"/>
     <option name="CONSOLE_CYAN_BRIGHT_OUTPUT" value="53d6c7"/>
     <option name="CONSOLE_WHITE_OUTPUT" value="f5e8c7"/>
     <option name="CONSOLE_GRAY_OUTPUT" value="fbf3db"/>
     <option name="CONSOLE_NORMAL_OUTPUT" value="f5e8c7"/>
-    <option name="CONSOLE_ERROR_OUTPUT" value="fa5750"/>
-    <option name="CONSOLE_USER_INPUT" value="75b938"/>
-    <option name="CONSOLE_SYSTEM_OUTPUT" value="8a7f6f"/>
+    <option name="CONSOLE_ERROR_OUTPUT" value="fc8c87"/>
+    <option name="CONSOLE_USER_INPUT" value="78be39"/>
+    <option name="CONSOLE_SYSTEM_OUTPUT" value="b2ab9f"/>
   </colors>
 
   <attributes>
@@ -73,13 +73,13 @@
     <!-- Syntax -->
     <option name="DEFAULT_BLOCK_COMMENT">
       <value>
-        <option name="FOREGROUND" value="8a7f6f"/>
+        <option name="FOREGROUND" value="b2ab9f"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT">
       <value>
-        <option name="FOREGROUND" value="8a7f6f"/>
+        <option name="FOREGROUND" value="b2ab9f"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
@@ -91,25 +91,25 @@
     </option>
     <option name="DEFAULT_LINE_COMMENT">
       <value>
-        <option name="FOREGROUND" value="8a7f6f"/>
+        <option name="FOREGROUND" value="b2ab9f"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
     <option name="DEFAULT_STRING">
       <value>
-        <option name="FOREGROUND" value="75b938"/>
+        <option name="FOREGROUND" value="78be39"/>
       </value>
     </option>
     <option name="DEFAULT_VALID_STRING_ESCAPE">
       <value>
-        <option name="FOREGROUND" value="f275be"/>
+        <option name="FOREGROUND" value="f489c7"/>
       </value>
     </option>
     <option name="DEFAULT_INVALID_STRING_ESCAPE">
       <value>
-        <option name="FOREGROUND" value="fa5750"/>
+        <option name="FOREGROUND" value="fc8c87"/>
         <option name="EFFECT_TYPE" value="2"/>
-        <option name="EFFECT_COLOR" value="fa5750"/>
+        <option name="EFFECT_COLOR" value="fc8c87"/>
       </value>
     </option>
     <option name="DEFAULT_NUMBER">
@@ -119,42 +119,42 @@
     </option>
     <option name="DEFAULT_KEYWORD">
       <value>
-        <option name="FOREGROUND" value="fa5750"/>
+        <option name="FOREGROUND" value="fc8c87"/>
       </value>
     </option>
     <option name="DEFAULT_FUNCTION_DECLARATION">
       <value>
-        <option name="FOREGROUND" value="4695f7"/>
+        <option name="FOREGROUND" value="73aff9"/>
       </value>
     </option>
     <option name="DEFAULT_FUNCTION_CALL">
       <value>
-        <option name="FOREGROUND" value="4695f7"/>
+        <option name="FOREGROUND" value="73aff9"/>
       </value>
     </option>
     <option name="DEFAULT_CLASS_NAME">
       <value>
-        <option name="FOREGROUND" value="af88eb"/>
+        <option name="FOREGROUND" value="bd9dee"/>
       </value>
     </option>
     <option name="DEFAULT_CLASS_REFERENCE">
       <value>
-        <option name="FOREGROUND" value="af88eb"/>
+        <option name="FOREGROUND" value="bd9dee"/>
       </value>
     </option>
     <option name="DEFAULT_INTERFACE_NAME">
       <value>
-        <option name="FOREGROUND" value="af88eb"/>
+        <option name="FOREGROUND" value="bd9dee"/>
       </value>
     </option>
     <option name="DEFAULT_CONSTANT">
       <value>
-        <option name="FOREGROUND" value="ed8649"/>
+        <option name="FOREGROUND" value="ef9762"/>
       </value>
     </option>
     <option name="DEFAULT_PREDEFINED_SYMBOL">
       <value>
-        <option name="FOREGROUND" value="ed8649"/>
+        <option name="FOREGROUND" value="ef9762"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
@@ -170,7 +170,7 @@
     </option>
     <option name="DEFAULT_PARAMETER">
       <value>
-        <option name="FOREGROUND" value="ed8649"/>
+        <option name="FOREGROUND" value="ef9762"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
@@ -181,12 +181,12 @@
     </option>
     <option name="DEFAULT_STATIC_FIELD">
       <value>
-        <option name="FOREGROUND" value="ed8649"/>
+        <option name="FOREGROUND" value="ef9762"/>
       </value>
     </option>
     <option name="DEFAULT_STATIC_METHOD">
       <value>
-        <option name="FOREGROUND" value="4695f7"/>
+        <option name="FOREGROUND" value="73aff9"/>
         <option name="FONT_TYPE" value="2"/>
       </value>
     </option>
@@ -232,12 +232,12 @@
     </option>
     <option name="DEFAULT_METADATA">
       <value>
-        <option name="FOREGROUND" value="f275be"/>
+        <option name="FOREGROUND" value="f489c7"/>
       </value>
     </option>
     <option name="DEFAULT_TAG">
       <value>
-        <option name="FOREGROUND" value="fa5750"/>
+        <option name="FOREGROUND" value="fc8c87"/>
       </value>
     </option>
     <option name="DEFAULT_ATTRIBUTE">
@@ -247,45 +247,45 @@
     </option>
     <option name="DEFAULT_ENTITY">
       <value>
-        <option name="FOREGROUND" value="f275be"/>
+        <option name="FOREGROUND" value="f489c7"/>
       </value>
     </option>
     <option name="DEFAULT_TEMPLATE_LANGUAGE_COLOR">
       <value>
-        <option name="FOREGROUND" value="af88eb"/>
+        <option name="FOREGROUND" value="bd9dee"/>
       </value>
     </option>
 
     <!-- Errors/warnings -->
     <option name="ERRORS_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="fa5750"/>
-        <option name="ERROR_STRIPE_COLOR" value="fa5750"/>
+        <option name="EFFECT_COLOR" value="fc8c87"/>
+        <option name="ERROR_STRIPE_COLOR" value="fc8c87"/>
         <option name="EFFECT_TYPE" value="2"/>
       </value>
     </option>
     <option name="WARNING_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="ed8649"/>
-        <option name="ERROR_STRIPE_COLOR" value="ed8649"/>
+        <option name="EFFECT_COLOR" value="ef9762"/>
+        <option name="ERROR_STRIPE_COLOR" value="ef9762"/>
         <option name="EFFECT_TYPE" value="2"/>
       </value>
     </option>
     <option name="INFO_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="4695f7"/>
+        <option name="EFFECT_COLOR" value="73aff9"/>
         <option name="EFFECT_TYPE" value="2"/>
       </value>
     </option>
     <option name="DEPRECATED_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="8a7f6f"/>
+        <option name="EFFECT_COLOR" value="b2ab9f"/>
         <option name="EFFECT_TYPE" value="3"/>
       </value>
     </option>
     <option name="NOT_USED_ELEMENT_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="8a7f6f"/>
+        <option name="FOREGROUND" value="b2ab9f"/>
       </value>
     </option>
 
@@ -321,7 +321,7 @@
     <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
       <value>
         <option name="BACKGROUND" value="3a332b"/>
-        <option name="ERROR_STRIPE_COLOR" value="ed8649"/>
+        <option name="ERROR_STRIPE_COLOR" value="ef9762"/>
       </value>
     </option>
     <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
@@ -341,7 +341,7 @@
     </option>
     <option name="UNMATCHED_BRACE_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="fa5750"/>
+        <option name="FOREGROUND" value="fc8c87"/>
         <option name="BACKGROUND" value="2e1f1d"/>
         <option name="FONT_TYPE" value="1"/>
       </value>
@@ -358,15 +358,15 @@
     <!-- Hyperlinks -->
     <option name="HYPERLINK_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="4695f7"/>
-        <option name="EFFECT_COLOR" value="4695f7"/>
+        <option name="FOREGROUND" value="73aff9"/>
+        <option name="EFFECT_COLOR" value="73aff9"/>
         <option name="EFFECT_TYPE" value="1"/>
       </value>
     </option>
     <option name="FOLLOWED_HYPERLINK_ATTRIBUTES">
       <value>
-        <option name="FOREGROUND" value="af88eb"/>
-        <option name="EFFECT_COLOR" value="af88eb"/>
+        <option name="FOREGROUND" value="bd9dee"/>
+        <option name="EFFECT_COLOR" value="bd9dee"/>
         <option name="EFFECT_TYPE" value="1"/>
       </value>
     </option>
@@ -390,12 +390,12 @@
     </option>
     <option name="MARKDOWN_CODE_SPAN">
       <value>
-        <option name="FOREGROUND" value="75b938"/>
+        <option name="FOREGROUND" value="78be39"/>
       </value>
     </option>
     <option name="MARKDOWN_LINK_DESTINATION">
       <value>
-        <option name="FOREGROUND" value="4695f7"/>
+        <option name="FOREGROUND" value="73aff9"/>
       </value>
     </option>
   </attributes>

@@ -9,7 +9,7 @@
 [colors.primary]
 background = "#1c1814"
 foreground = "#f5e8c7"
-dim_foreground = "#8a7f6f"
+dim_foreground = "#b2ab9f"
 bright_foreground = "#fbf3db"
 
 [colors.cursor]
@@ -30,7 +30,7 @@ background = "#dbb32d"
 
 [colors.search.focused_match]
 foreground = "#1c1814"
-background = "#ed8649"
+background = "#ef9762"
 
 [colors.hints.start]
 foreground = "#1c1814"
@@ -38,7 +38,7 @@ background = "#dbb32d"
 
 [colors.hints.end]
 foreground = "#1c1814"
-background = "#8a7f6f"
+background = "#b2ab9f"
 
 [colors.line_indicator]
 foreground = "None"
@@ -50,20 +50,20 @@ background = "#26211c"
 
 [colors.normal]
 black   = "#1c1814"
-red     = "#fa5750"
-green   = "#75b938"
+red     = "#fc8c87"
+green   = "#78be39"
 yellow  = "#dbb32d"
-blue    = "#4695f7"
-magenta = "#f275be"
+blue    = "#73aff9"
+magenta = "#f489c7"
 cyan    = "#41c7b9"
 white   = "#f5e8c7"
 
 [colors.bright]
 black   = "#3a332b"
-red     = "#ff665c"
+red     = "#ff8b83"
 green   = "#84c747"
 yellow  = "#ebc13d"
-blue    = "#58a3ff"
+blue    = "#6dafff"
 magenta = "#ff84cd"
 cyan    = "#53d6c7"
 white   = "#fbf3db"
@@ -76,4 +76,4 @@ yellow  = "#b08c25"
 blue    = "#3878c6"
 magenta = "#c25e99"
 cyan    = "#349e94"
-white   = "#8a7f6f"
+white   = "#b2ab9f"

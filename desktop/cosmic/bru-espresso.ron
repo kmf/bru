@@ -14,9 +14,9 @@
         name: "bru-espresso",
 
         // base accents
-        blue:          (red: 0.275, green: 0.584, blue: 0.969, alpha: 1.0),  // #4695f7
-        red:           (red: 0.980, green: 0.341, blue: 0.314, alpha: 1.0),  // #fa5750
-        green:         (red: 0.459, green: 0.722, blue: 0.220, alpha: 1.0),  // #75b938
+        blue:          (red: 0.275, green: 0.584, blue: 0.969, alpha: 1.0),  // #73aff9
+        red:           (red: 0.980, green: 0.341, blue: 0.314, alpha: 1.0),  // #fc8c87
+        green:         (red: 0.459, green: 0.722, blue: 0.220, alpha: 1.0),  // #78be39
         yellow:        (red: 0.859, green: 0.702, blue: 0.176, alpha: 1.0),  // #dbb32d
 
         // cosmic-specific brights — more saturated for desktop UI
@@ -27,14 +27,14 @@
         bright_orange: (red: 0.957, green: 0.502, blue: 0.251, alpha: 1.0),  // #f48040
 
         // accent slots
-        accent_blue:   (red: 0.275, green: 0.584, blue: 0.969, alpha: 1.0),  // #4695f7
-        accent_green:  (red: 0.459, green: 0.722, blue: 0.220, alpha: 1.0),  // #75b938
-        accent_indigo: (red: 0.686, green: 0.533, blue: 0.922, alpha: 1.0),  // #af88eb
-        accent_orange: (red: 0.929, green: 0.525, blue: 0.286, alpha: 1.0),  // #ed8649
-        accent_pink:   (red: 0.949, green: 0.459, blue: 0.745, alpha: 1.0),  // #f275be
-        accent_purple: (red: 0.686, green: 0.533, blue: 0.922, alpha: 1.0),  // #af88eb
-        accent_red:    (red: 0.980, green: 0.341, blue: 0.314, alpha: 1.0),  // #fa5750
-        accent_warm_grey: (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0), // #8a7f6f
+        accent_blue:   (red: 0.275, green: 0.584, blue: 0.969, alpha: 1.0),  // #73aff9
+        accent_green:  (red: 0.459, green: 0.722, blue: 0.220, alpha: 1.0),  // #78be39
+        accent_indigo: (red: 0.686, green: 0.533, blue: 0.922, alpha: 1.0),  // #bd9dee
+        accent_orange: (red: 0.929, green: 0.525, blue: 0.286, alpha: 1.0),  // #ef9762
+        accent_pink:   (red: 0.949, green: 0.459, blue: 0.745, alpha: 1.0),  // #f489c7
+        accent_purple: (red: 0.686, green: 0.533, blue: 0.922, alpha: 1.0),  // #bd9dee
+        accent_red:    (red: 0.980, green: 0.341, blue: 0.314, alpha: 1.0),  // #fc8c87
+        accent_warm_grey: (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0), // #b2ab9f
         accent_yellow: (red: 0.859, green: 0.702, blue: 0.176, alpha: 1.0),  // #dbb32d
 
         // ext slots — cosmic-specific bright accents
@@ -43,7 +43,7 @@
         ext_pink:      (red: 1.000, green: 0.408, blue: 0.753, alpha: 1.0),  // #ff68c0  bright_magenta
         ext_purple:    (red: 0.722, green: 0.494, blue: 0.961, alpha: 1.0),  // #b87ef5  bright_violet
         ext_indigo:    (red: 0.239, green: 0.565, blue: 1.000, alpha: 1.0),  // #3d90ff
-        ext_warm_grey: (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0),  // #8a7f6f
+        ext_warm_grey: (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0),  // #b2ab9f
         ext_yellow:    (red: 0.894, green: 0.722, blue: 0.149, alpha: 1.0),  // #e4b826
 
         // neutrals — gray and neutral ramp
@@ -55,8 +55,8 @@
         neutral_2:     (red: 0.196, green: 0.169, blue: 0.137, alpha: 1.0),  // #322b23
         neutral_3:     (red: 0.227, green: 0.200, blue: 0.169, alpha: 1.0),  // #3a332b
         neutral_4:     (red: 0.380, green: 0.341, blue: 0.294, alpha: 1.0),  // #61574b
-        neutral_5:     (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0),  // #8a7f6f
-        neutral_6:     (red: 0.710, green: 0.655, blue: 0.569, alpha: 1.0),  // #b5a791
+        neutral_5:     (red: 0.541, green: 0.498, blue: 0.435, alpha: 1.0),  // #b2ab9f
+        neutral_6:     (red: 0.710, green: 0.655, blue: 0.569, alpha: 1.0),  // #c4b79a
         neutral_7:     (red: 0.859, green: 0.796, blue: 0.694, alpha: 1.0),  // #dbcbb1
         neutral_8:     (red: 0.961, green: 0.910, blue: 0.780, alpha: 1.0),  // #f5e8c7  fg
         neutral_9:     (red: 0.984, green: 0.953, blue: 0.859, alpha: 1.0),  // #fbf3db  fg-alt

@@ -14,14 +14,14 @@
       "toolbar_text":                    [245, 232, 199],
 
       "tab_text":                        [245, 232, 199],
-      "tab_background_text":             [138, 127, 111],
-      "tab_background_text_inactive":    [138, 127, 111],
+      "tab_background_text":             [178, 171, 159],
+      "tab_background_text_inactive":    [178, 171, 159],
 
       "bookmark_text":                   [245, 232, 199],
 
       "ntp_background":                  [28, 24, 20],
       "ntp_text":                        [245, 232, 199],
-      "ntp_link":                        [70, 149, 247],
+      "ntp_link":                        [115, 175, 249],
       "ntp_header":                      [219, 179, 45],
 
       "button_background":               [58, 51, 43],

@@ -17,23 +17,23 @@ set -euo pipefail
 VARIANT="${BRU_VARIANT:-espresso}"
 
 if [[ "$VARIANT" == "latte" ]]; then
-  FG_MUTED="138;127;111"   # #8a7f6f
-  YELLOW="173;137;0"        # #ad8900
-  ORANGE="194;93;30"        # #c25d1e
+  FG_MUTED="178;171;159"   # #b2ab9f
+  YELLOW="173;137;0"        # #896c00
+  ORANGE="194;93;30"        # #b2551c
   RED="210;33;45"           # #d2212d
-  BLUE="0;114;212"          # #0072d4
-  TEAL="0;156;143"          # #009c8f
-  GREEN="72;145;0"          # #489100
-  VIOLET="135;98;198"       # #8762c6
+  BLUE="0;114;212"          # #006fcf
+  TEAL="0;156;143"          # #007d73
+  GREEN="72;145;0"          # #3f7e00
+  VIOLET="135;98;198"       # #815ac3
 else
-  FG_MUTED="138;127;111"    # #8a7f6f
+  FG_MUTED="120;110;97"    # #786e61
   YELLOW="219;179;45"       # #dbb32d
-  ORANGE="237;134;73"       # #ed8649
-  RED="250;87;80"           # #fa5750
-  BLUE="70;149;247"         # #4695f7
+  ORANGE="237;134;73"       # #ef9762
+  RED="250;87;80"           # #fc8c87
+  BLUE="70;149;247"         # #73aff9
   TEAL="65;199;185"         # #41c7b9
-  GREEN="117;185;56"        # #75b938
-  VIOLET="175;136;235"      # #af88eb
+  GREEN="117;185;56"        # #78be39
+  VIOLET="175;136;235"      # #bd9dee
 fi
 
 # ANSI truecolor: \e[38;2;R;G;Bm ... \e[0m

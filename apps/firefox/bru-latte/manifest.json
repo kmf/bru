@@ -18,7 +18,7 @@
       "toolbar_field":               "#faf3e0",
       "toolbar_field_focus":         "#f3ead0",
       "toolbar_field_border":        "#e0d4b0",
-      "toolbar_field_border_focus":  "#ad8900",
+      "toolbar_field_border_focus":  "#896c00",
       "toolbar_field_text":          "#3a2f22",
       "toolbar_field_text_focus":    "#3a2f22",
       "toolbar_field_highlight":     "#ece3cc",
@@ -29,10 +29,10 @@
       "toolbar_vertical_separator":  "#e0d4b0",
 
       "tab_text":                    "#3a2f22",
-      "tab_background_text":         "#8a7f6f",
+      "tab_background_text":         "#786e61",
       "tab_background_separator":    "#e0d4b0",
-      "tab_line":                    "#ad8900",
-      "tab_loading":                 "#ad8900",
+      "tab_line":                    "#896c00",
+      "tab_loading":                 "#896c00",
       "tab_selected":                "#ece3cc",
 
       "bookmark_text":               "#3a2f22",
@@ -40,7 +40,7 @@
       "button_background_active":    "#e0d4b0",
 
       "icons":                       "#3a2f22",
-      "icons_attention":             "#ad8900",
+      "icons_attention":             "#896c00",
 
       "ntp_background":              "#faf3e0",
       "ntp_card_background":         "#f3ead0",
@@ -54,7 +54,7 @@
 
       "sidebar":                     "#faf3e0",
       "sidebar_border":              "#e0d4b0",
-      "sidebar_highlight":           "#ad8900",
+      "sidebar_highlight":           "#896c00",
       "sidebar_highlight_text":      "#faf3e0",
       "sidebar_text":                "#3a2f22",
 

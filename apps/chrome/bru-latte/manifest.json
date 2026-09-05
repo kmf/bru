@@ -14,21 +14,21 @@
       "toolbar_text":                    [58, 47, 34],
 
       "tab_text":                        [58, 47, 34],
-      "tab_background_text":             [138, 127, 111],
-      "tab_background_text_inactive":    [138, 127, 111],
+      "tab_background_text":             [120, 110, 97],
+      "tab_background_text_inactive":    [120, 110, 97],
 
       "bookmark_text":                   [58, 47, 34],
 
       "ntp_background":                  [250, 243, 224],
       "ntp_text":                        [58, 47, 34],
-      "ntp_link":                        [0, 114, 212],
-      "ntp_header":                      [173, 137, 0],
+      "ntp_link":                        [0, 111, 207],
+      "ntp_header":                      [137, 108, 0],
 
       "button_background":               [224, 212, 176],
       "omnibox_background":              [243, 234, 208],
       "omnibox_text":                    [58, 47, 34],
 
-      "toolbar_button_icon":             [173, 137, 0]
+      "toolbar_button_icon":             [137, 108, 0]
     },
     "tints": {
       "buttons": [-1, -1, 0.3]

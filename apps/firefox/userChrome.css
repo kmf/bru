@@ -22,10 +22,10 @@
   --bru-border:    #3a332b;
   --bru-fg:        #f5e8c7;
   --bru-fg-alt:    #fbf3db;
-  --bru-fg-muted:  #8a7f6f;
+  --bru-fg-muted:  #b2ab9f;
   --bru-yellow:    #dbb32d;
-  --bru-blue:      #4695f7;
-  --bru-red:       #fa5750;
+  --bru-blue:      #73aff9;
+  --bru-red:       #fc8c87;
   --bru-teal:      #41c7b9;
 }
 
@@ -37,11 +37,11 @@
     --bru-border:    #e0d4b0;
     --bru-fg:        #3a2f22;
     --bru-fg-alt:    #2d241a;
-    --bru-fg-muted:  #8a7f6f;
-    --bru-yellow:    #ad8900;
-    --bru-blue:      #0072d4;
+    --bru-fg-muted:  #786e61;
+    --bru-yellow:    #896c00;
+    --bru-blue:      #006fcf;
     --bru-red:       #d2212d;
-    --bru-teal:      #009c8f;
+    --bru-teal:      #007d73;
   }
 }
 
