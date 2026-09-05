@@ -5,7 +5,7 @@
 
 **Name:** Bru
 **Variants:** `bru-espresso` (dark) · `bru-latte` (light)
-**Version:** 1.0
+**Version:** 1.2
 **Lineage:** Solarized (Ethan Schoonover, 2011) → Selenized (Jan Warchol) → Bru
 **License:** MIT
 
@@ -344,7 +344,7 @@ For theme build pipelines.
 ```json
 {
   "name": "Bru",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "variants": {
     "bru-espresso": {
       "type": "dark",

@@ -2,7 +2,7 @@
 
 ;; Author: kmf
 ;; URL: https://github.com/kmf/bru
-;; Version: 1.0.0
+;; Version: 1.2.0
 ;; Package-Requires: ((emacs "24.1"))
 
 ;;; Commentary:
