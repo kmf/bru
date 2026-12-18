@@ -39,10 +39,10 @@
         "id": "espresso",
         "name": "Espresso",
         "dark": {
-          "surface": "#26211c",
+          "surface": "#1c1814",
           "surfaceVariant": "#322b23",
           "background": "#1c1814",
-          "surfaceContainer": "#26211c",
+          "surfaceContainer": "#322b23",
           "surfaceContainerHigh": "#322b23",
           "surfaceContainerHighest": "#3a332b",
           "surfaceContainerLow": "#211d19",
