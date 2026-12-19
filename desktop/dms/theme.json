@@ -43,8 +43,8 @@
           "surfaceVariant": "#322b23",
           "background": "#1c1814",
           "surfaceContainer": "#322b23",
-          "surfaceContainerHigh": "#322b23",
-          "surfaceContainerHighest": "#3a332b",
+          "surfaceContainerHigh": "#453a2f",
+          "surfaceContainerHighest": "#4d4135",
           "surfaceContainerLow": "#211d19",
           "surfaceContainerLowest": "#211d19"
         }
